@@ -1,0 +1,21 @@
+# dependencies
+node_modules/
+
+# environment files (keep the .env.example files)
+.env
+.env.local
+.env.*.local
+
+# build output
+frontend/dist/
+dist/
+
+# logs
+*.log
+npm-debug.log*
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
